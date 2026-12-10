@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-23)
+## Unreleased (2026-12-10)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#15970](https://github.com/stdlib-js/stdlib/issues/15970)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,7 @@
 
 <details>
 
+-   [`c6d7b78`](https://github.com/stdlib-js/stdlib/commit/c6d7b7844149b5190e1b6dbcc1fb6fcfa66ba8cc) - **chore:** fix JavaScript lint errors [(#15976)](https://github.com/stdlib-js/stdlib/pull/15976) _(by Devansh Patel)_
 -   [`513eef6`](https://github.com/stdlib-js/stdlib/commit/513eef6f9c2c70bff4dc3c0a719d4c6dbfe2e8a4) - **docs:** add missing space and fix punctuation [(#14226)](https://github.com/stdlib-js/stdlib/pull/14226) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,8 +37,9 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
+-   Devansh Patel
 -   Philipp Burckhardt
 
 </section>
